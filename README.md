@@ -50,6 +50,7 @@
 - [ThePDF](https://the-pdf.com) - 55+ PDF tools: merge, split, compress, convert, edit.
 - [iLovePDF](https://www.ilovepdf.com) - PDF tools collection.
 - [SmallPDF](https://smallpdf.com) - PDF tools and converter.
+- [convertir-fichier.fr](https://convertir-fichier.fr/) - Online file converter for images, PDF (merge, split, compress), audio, video and documents; French-language interface.
 
 ## SEO Tools
 
